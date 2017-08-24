@@ -4,4 +4,5 @@ recon--tool
 erlang-in-anger--gc
 
 <hr>
-[to-a-page](./wiki/to-a-page)
+
+[to-a-page](../to-a-page)
