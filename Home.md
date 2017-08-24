@@ -5,4 +5,4 @@ erlang-in-anger--gc
 
 <hr>
 
-[to-a-page](../to-a-page)
+[to-a-page](./to-a-page)
